@@ -1,0 +1,23 @@
+{
+  "name": "Benditos",
+  "short_name": "Benditos",
+  "description": "Smash burguer, crepe francês, cachorro quente e porções em Glória de Dourados. Peça pelo WhatsApp.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#062820",
+  "theme_color": "#062820",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
